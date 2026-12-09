@@ -1,0 +1,15 @@
+# Arduino / derleme çıktıları
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Editör ve sistem dosyaları
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Kişisel bilgiler (yanlışlıkla eklenmesin)
+secrets.h
